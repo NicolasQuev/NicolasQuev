@@ -138,7 +138,8 @@
 
 | | |
 | :-- | :-- |
-| ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000000) | Agents Course — Certificate of Excellence (Dic 2026) · [ver certificado](https://nicqevportafolio.vercel.app/assets/Hugging_Face_Agents_Course.pdf) |
+| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) | AWS Knowledge: Cloud Essentials (Dic 2026) · [ver en Credly](https://www.credly.com/badges/f03534ce-a138-468a-be93-c31a4a3604ee/public_url) |
+| ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000000) | Agents Course (Certificate of Excellence) · [ver](https://nicqevportafolio.vercel.app/assets/Hugging_Face_Agents_Course.pdf) · MCP Course Unit 3 (Production Automation) · [ver](https://nicqevportafolio.vercel.app/assets/Hugging_Face_MCP_Course_Unit3.pdf) |
 | ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white) | Beta tester de usabilidad (Flow App) · User Research en Google WebDev Insights (C Space) |
 | ![Microsoft](https://img.shields.io/badge/Microsoft-5E5E5E?style=flat-square&logo=microsoft&logoColor=white) | AI Skills Fest 2026 · [ver en Credly](https://www.credly.com/badges/f3eff294-7612-4441-82be-50751f2afb53/public_url) |
 | ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) | Python for Data Science · Fundamentos de IA · Containers, Kubernetes & OpenShift |
