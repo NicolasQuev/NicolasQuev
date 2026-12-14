@@ -25,7 +25,7 @@
   <img src="assets/h-sobre-mi-dark.svg" width="100%" alt="🌸 Sobre mí">
 </picture>
 
-- 🌐 Lideré el código de **[SISMOS-PERÚ](https://nicqevportafolio.vercel.app/proyectos/seismic-ml)**: plataforma de Machine Learning conectada en vivo al IGP (`+25,800` sismos) con **Python, Scikit-learn, Streamlit y PyDeck**.
+- 🌐 Lideré el código de **[SISMOS-PERÚ](https://github.com/NicolasQuev/SISMOS-PERU)**: plataforma de Machine Learning conectada en vivo al IGP (`+25,800` sismos) con **Python, Scikit-learn, Streamlit y PyDeck**.
 - 📱 Publiqué **[Luna](https://play.google.com/store/apps/details?id=com.luna.ciclokawaii)** en Google Play: una app de ciclo menstrual offline, sin cuentas, con **5.0 ★**.
 - ⚡ Hago web rápida con **React, Next.js y Vite**, y apps en tiempo real con **Supabase + PostgreSQL**.
 - 🔍 Beta tester de usabilidad en **Google Flow** y participante de User Research en **Google WebDev Insights (C Space)**.
