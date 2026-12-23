@@ -15,6 +15,7 @@
   <a href="https://www.linkedin.com/in/nicolas-andre-quevedo-sanchez-841a0b39a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nicolasquevedo20@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://play.google.com/store/apps/details?id=com.luna.ciclokawaii"><img src="https://img.shields.io/badge/Google_Play-EC4899?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play"></a>
+  <a href="https://ko-fi.com/nicolasquevdev"><img src="https://img.shields.io/badge/Donaciones-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Donaciones en Ko-fi"></a>
   <br>
   <img src="https://komarev.com/ghpvc/?username=NicolasQuev&style=flat-square&color=38bdf8&label=visitas" alt="Visitas">
 </p>
@@ -157,6 +158,18 @@
   <a href="https://nicqevportafolio.vercel.app/"><img src="https://api.iconify.design/simple-icons/vercel.svg?color=%23A855F7" width="38" alt="Portafolio"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://wa.me/51982075166"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%2325D366" width="44" alt="WhatsApp"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://discord.com/channels/@me/1456788077971378322"><img src="https://api.iconify.design/mdi/discord.svg?color=%235865F2" width="44" alt="Discord"></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://ko-fi.com/nicolasquevdev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/kofi-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/kofi-light.svg">
+      <img src="assets/kofi-dark.svg" width="100%" alt="Donaciones en Ko-fi — Apoya mi trabajo con un café (ko-fi.com/nicolasquevdev)">
+    </picture>
+  </a>
 </p>
 
 <p align="center"><i>"El código es arte en constante evolución."</i> ✨</p>
