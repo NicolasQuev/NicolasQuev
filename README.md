@@ -88,7 +88,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌐 <a href="https://nicqevportafolio.vercel.app/proyectos/seismic-ml">SISMOS-PERÚ (Agente Sísmico ML)</a></h4>
+      <h4>🌐 <a href="https://github.com/NicolasQuev/SISMOS-PERU">SISMOS-PERÚ (Agente Sísmico ML)</a></h4>
       <img src="https://img.shields.io/badge/IGP%2FCENSIS-25.8k_sismos-0ea5e9?style=flat-square&logo=python&logoColor=white" alt="IGP">
       <img src="https://img.shields.io/badge/ROC--AUC-0.85-22c55e?style=flat-square" alt="ML">
       <p>Monitoreo en vivo, simulador post-sismo, clustering 3D (K-Means/DBSCAN) y pronóstico regional Voronoi.</p>
