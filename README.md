@@ -4,7 +4,7 @@
   <img src="assets/banner-dark.svg" width="100%" alt="Nicolás Quevedo · Fullstack & Mobile Developer">
 </picture>
 
-<br><br>
+<p></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-sobre-mi-dark.svg">
