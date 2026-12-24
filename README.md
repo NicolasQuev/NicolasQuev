@@ -13,7 +13,7 @@
 </picture>
 
 - 🌐 Lideré el código de **[SISMOS-PERÚ](https://github.com/NicolasQuev/SISMOS-PERU)**: plataforma de Machine Learning conectada en vivo al IGP (`+25,800` sismos) con **Python, Scikit-learn, Streamlit y PyDeck**.
-- 📱 Publiqué **[Luna](https://play.google.com/store/apps/details?id=com.luna.ciclokawaii)** en Google Play: una app de ciclo menstrual offline, sin cuentas, con **5.0 ★**.
+- 📱 Publiqué **[Luna](https://play.google.com/store/apps/details?id=com.luna.ciclokawaii)** en Google Play: una app de ciclo menstrual offline, con cuenta opcional y **5.0 ★**.
 - ⚡ Hago web rápida con **React, Next.js y Vite**, y apps en tiempo real con **Supabase + PostgreSQL**.
 - 🔍 Beta tester de usabilidad en **Google Flow** y participante de User Research en **Google WebDev Insights (C Space)**.
 
@@ -62,8 +62,8 @@
     <td width="50%" valign="top">
       <h4><a href="https://play.google.com/store/apps/details?id=com.luna.ciclokawaii"><img src="assets/p-luna.svg" width="100%" alt="Luna"></a></h4>
       <img src="https://img.shields.io/badge/Google_Play-5.0_★-F0F6FC?style=flat-square&logo=googleplay&logoColor=white&labelColor=21262D" alt="5.0">
-      <img src="https://img.shields.io/badge/offline--first-sin_cuentas-F0F6FC?style=flat-square&labelColor=21262D" alt="Offline">
-      <p>App Android para seguir tu ciclo. Tus datos se quedan en tu teléfono.</p>
+      <img src="https://img.shields.io/badge/offline--first-cuenta_opcional-F0F6FC?style=flat-square&labelColor=21262D" alt="Offline">
+      <p>App Android para seguir tu ciclo. Tus datos se quedan en tu teléfono, salvo que actives la copia en la nube o el modo pareja.</p>
       <sub><code>Android</code> <code>UI/UX</code> <code>Privacidad</code></sub>
     </td>
     <td width="50%" valign="top">
