@@ -4,21 +4,7 @@
   <img src="assets/banner-dark.svg" width="100%" alt="Nicolás Quevedo · Fullstack & Mobile Developer">
 </picture>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/0BBmdfFs2DqtnvvLM9/200w.gif" height="96" alt="Rika saludando">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=560&height=96&lines=%C2%A1Hola!+Soy+Nicol%C3%A1s+Quevedo;Fullstack+%26+Mobile+Developer;SISMOS-PER%C3%9A+%C2%B7+ML+con+%2B25k+sismos+IGP;Creador+de+Luna+%C2%B7+5.0%E2%98%85+en+Google+Play;Realtime+con+Supabase+%2B+PostgreSQL" alt="Typing SVG">
-  <img src="https://media.giphy.com/media/kfHcSIE54oh0tGhUm7/200w.gif" height="96" alt="Rika">
-</p>
-
-<p align="center">
-  <a href="https://nicqevportafolio.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-A855F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"></a>
-  <a href="https://www.linkedin.com/in/nicolas-andre-quevedo-sanchez-841a0b39a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:nicolasquevedo20@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.luna.ciclokawaii"><img src="https://img.shields.io/badge/Google_Play-EC4899?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play"></a>
-  <a href="https://ko-fi.com/nicolasquevdev"><img src="https://img.shields.io/badge/Donaciones-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Donaciones en Ko-fi"></a>
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=NicolasQuev&style=flat-square&color=38bdf8&label=visitas" alt="Visitas">
-</p>
+<p></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-sobre-mi-dark.svg">
@@ -74,44 +60,44 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📱 <a href="https://play.google.com/store/apps/details?id=com.luna.ciclokawaii">Luna</a></h4>
-      <img src="https://img.shields.io/badge/Google_Play-5.0_★-ec4899?style=flat-square&logo=googleplay&logoColor=white" alt="5.0">
-      <img src="https://img.shields.io/badge/offline--first-sin_cuentas-22c55e?style=flat-square" alt="Offline">
+      <h4><a href="https://play.google.com/store/apps/details?id=com.luna.ciclokawaii"><img src="assets/p-luna.svg" width="100%" alt="Luna"></a></h4>
+      <img src="https://img.shields.io/badge/Google_Play-5.0_★-F0F6FC?style=flat-square&logo=googleplay&logoColor=white&labelColor=21262D" alt="5.0">
+      <img src="https://img.shields.io/badge/offline--first-sin_cuentas-F0F6FC?style=flat-square&labelColor=21262D" alt="Offline">
       <p>App Android para seguir tu ciclo. Tus datos se quedan en tu teléfono.</p>
       <sub><code>Android</code> <code>UI/UX</code> <code>Privacidad</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🎟️ Muchik Eventos</h4>
-      <img src="https://img.shields.io/badge/Realtime-QR-f97316?style=flat-square&logo=supabase&logoColor=white" alt="Realtime">
+      <h4><img src="assets/p-muchik.svg" width="100%" alt="Muchik Eventos"></h4>
+      <img src="https://img.shields.io/badge/Realtime-QR-F0F6FC?style=flat-square&logo=supabase&logoColor=white&labelColor=21262D" alt="Realtime">
       <p>Control de acceso a eventos: escaneas el QR y la entrada se valida al instante.</p>
       <sub><code>Vanilla JS</code> <code>Vite</code> <code>Supabase Realtime</code> <code>jsPDF</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌐 <a href="https://github.com/NicolasQuev/SISMOS-PERU">SISMOS-PERÚ (Agente Sísmico ML)</a></h4>
-      <img src="https://img.shields.io/badge/IGP%2FCENSIS-25.8k_sismos-0ea5e9?style=flat-square&logo=python&logoColor=white" alt="IGP">
-      <img src="https://img.shields.io/badge/ROC--AUC-0.85-22c55e?style=flat-square" alt="ML">
+      <h4><a href="https://github.com/NicolasQuev/SISMOS-PERU"><img src="assets/p-sismos.svg" width="100%" alt="SISMOS-PERÚ (Agente Sísmico ML)"></a></h4>
+      <img src="https://img.shields.io/badge/IGP%2FCENSIS-25.8k_sismos-F0F6FC?style=flat-square&logo=python&logoColor=white&labelColor=21262D" alt="IGP">
+      <img src="https://img.shields.io/badge/ROC--AUC-0.85-F0F6FC?style=flat-square&labelColor=21262D" alt="ML">
       <p>Monitoreo en vivo, simulador post-sismo, clustering 3D (K-Means/DBSCAN) y pronóstico regional Voronoi.</p>
       <sub><code>Python</code> <code>Scikit-learn</code> <code>Streamlit</code> <code>PyDeck</code> <code>Pytest</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>📚 Repositorio Docente</h4>
-      <img src="https://img.shields.io/badge/PDFs-filtro_instantáneo-3b82f6?style=flat-square&logo=javascript&logoColor=white" alt="PDF">
+      <h4><img src="assets/p-repositorio.svg" width="100%" alt="Repositorio Docente"></h4>
+      <img src="https://img.shields.io/badge/PDFs-filtro_instantáneo-F0F6FC?style=flat-square&logo=javascript&logoColor=white&labelColor=21262D" alt="PDF">
       <p>Biblioteca de revistas y PDFs de Derecho Penal para un docente universitario.</p>
       <sub><code>React</code> <code>Vite</code> <code>Intersection Observer</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🏮 <a href="https://nicolasquev.github.io/Hanko/">Hanko</a></h4>
-      <img src="https://img.shields.io/badge/GitHub_Pages-live-c33f1b?style=flat-square&logo=github&logoColor=white" alt="Live">
+      <h4><a href="https://nicolasquev.github.io/Hanko/"><img src="assets/p-hanko.svg" width="100%" alt="Hanko"></a></h4>
+      <img src="https://img.shields.io/badge/GitHub_Pages-live-F0F6FC?style=flat-square&logo=github&logoColor=white&labelColor=21262D" alt="Live">
       <p>Tracker de anime con estética de catálogo impreso. Todo se guarda en tu navegador.</p>
       <sub><code>Next.js</code> <code>TypeScript</code> <code>GSAP</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 Discord Bot</h4>
-      <img src="https://img.shields.io/badge/Bot-24/7-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Bot">
+      <h4><img src="assets/p-bot.svg" width="100%" alt="Discord Bot"></h4>
+      <img src="https://img.shields.io/badge/Bot-24/7-F0F6FC?style=flat-square&logo=discord&logoColor=white&labelColor=21262D" alt="Bot">
       <p>Galleta de la fortuna, cumpleaños automáticos y datos guardados en la nube.</p>
       <sub><code>Python</code> <code>discord.py</code> <code>Supabase</code></sub>
     </td>
@@ -126,8 +112,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=NicolasQuev&hide_border=true&background=0D1117&stroke=21262D&ring=38BDF8&fire=F472B6&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=38BDF8&sideLabels=8B949E&dates=6E7681&locale=es">
-    <img src="https://streak-stats.demolab.com?user=NicolasQuev&hide_border=true&ring=0284C7&fire=DB2777&currStreakLabel=0284C7&locale=es" alt="Racha de contribuciones">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=NicolasQuev&hide_border=true&background=0D1117&stroke=21262D&ring=E60012&fire=E60012&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0F6FC&sideLabels=8B949E&dates=6E7681&locale=es">
+    <img src="https://streak-stats.demolab.com?user=NicolasQuev&hide_border=true&ring=E60012&fire=E60012&currStreakLabel=1F2328&locale=es" alt="Racha de contribuciones">
   </picture>
 </p>
 
@@ -139,12 +125,12 @@
 
 | | |
 | :-- | :-- |
-| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) | AWS Knowledge: Cloud Essentials (Dic 2026) · [ver en Credly](https://www.credly.com/badges/f03534ce-a138-468a-be93-c31a4a3604ee/public_url) |
-| ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000000) | Agents Course (Certificate of Excellence) · [ver](https://nicqevportafolio.vercel.app/assets/Hugging_Face_Agents_Course.pdf) · MCP Course Unit 3 (Production Automation) · [ver](https://nicqevportafolio.vercel.app/assets/Hugging_Face_MCP_Course_Unit3.pdf) |
-| ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white) | Beta tester de usabilidad (Flow App) · User Research en Google WebDev Insights (C Space) |
-| ![Microsoft](https://img.shields.io/badge/Microsoft-5E5E5E?style=flat-square&logo=microsoft&logoColor=white) | AI Skills Fest 2026 · [ver en Credly](https://www.credly.com/badges/f3eff294-7612-4441-82be-50751f2afb53/public_url) |
-| ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) | Python for Data Science · Fundamentos de IA · Containers, Kubernetes & OpenShift |
-| ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | Intro to Data Science · Intro to Modern AI · Intro to Cybersecurity |
+| <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/AWS-21262D?style=flat-square&logo=amazonwebservices&logoColor=white"><img src="https://img.shields.io/badge/AWS-F0F6FC?style=flat-square&logo=amazonwebservices&logoColor=black" alt="AWS"></picture> | AWS Knowledge: Cloud Essentials (Dic 2026) · [ver en Credly](https://www.credly.com/badges/f03534ce-a138-468a-be93-c31a4a3604ee/public_url) |
+| <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Hugging_Face-21262D?style=flat-square&logo=huggingface&logoColor=white"><img src="https://img.shields.io/badge/Hugging_Face-F0F6FC?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></picture> | Agents Course (Certificate of Excellence) · [ver](https://nicqevportafolio.vercel.app/assets/Hugging_Face_Agents_Course.pdf) · MCP Course Unit 3 (Production Automation) · [ver](https://nicqevportafolio.vercel.app/assets/Hugging_Face_MCP_Course_Unit3.pdf) |
+| <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Google-21262D?style=flat-square&logo=google&logoColor=white"><img src="https://img.shields.io/badge/Google-F0F6FC?style=flat-square&logo=google&logoColor=black" alt="Google"></picture> | Beta tester de usabilidad (Flow App) · User Research en Google WebDev Insights (C Space) |
+| <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Microsoft-21262D?style=flat-square&logo=microsoft&logoColor=white"><img src="https://img.shields.io/badge/Microsoft-F0F6FC?style=flat-square&logo=microsoft&logoColor=black" alt="Microsoft"></picture> | AI Skills Fest 2026 · [ver en Credly](https://www.credly.com/badges/f3eff294-7612-4441-82be-50751f2afb53/public_url) |
+| <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/IBM-21262D?style=flat-square&logo=ibm&logoColor=white"><img src="https://img.shields.io/badge/IBM-F0F6FC?style=flat-square&logo=ibm&logoColor=black" alt="IBM"></picture> | Python for Data Science · Fundamentos de IA · Containers, Kubernetes & OpenShift |
+| <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Cisco-21262D?style=flat-square&logo=cisco&logoColor=white"><img src="https://img.shields.io/badge/Cisco-F0F6FC?style=flat-square&logo=cisco&logoColor=black" alt="Cisco"></picture> | Intro to Data Science · Intro to Modern AI · Intro to Cybersecurity |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-contacto-dark.svg">
@@ -153,11 +139,11 @@
 </picture>
 
 <p align="center">
-  <a href="mailto:nicolasquevedo20@gmail.com"><img src="https://api.iconify.design/mdi/gmail.svg?color=%23EA4335" width="44" alt="Gmail"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/nicolas-andre-quevedo-sanchez-841a0b39a"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2" width="44" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://nicqevportafolio.vercel.app/"><img src="https://api.iconify.design/simple-icons/vercel.svg?color=%23A855F7" width="38" alt="Portafolio"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://wa.me/51982075166"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%2325D366" width="44" alt="WhatsApp"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://discord.com/channels/@me/1456788077971378322"><img src="https://api.iconify.design/mdi/discord.svg?color=%235865F2" width="44" alt="Discord"></a>
+  <a href="mailto:nicolasquevedo20@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/mdi/gmail.svg?color=%231F2328"><img src="https://api.iconify.design/mdi/gmail.svg?color=%23F0F6FC" width="44" alt="Gmail"></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nicolas-andre-quevedo-sanchez-841a0b39a"><picture><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/mdi/linkedin.svg?color=%231F2328"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%23F0F6FC" width="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://nicqevportafolio.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/simple-icons/vercel.svg?color=%231F2328"><img src="https://api.iconify.design/simple-icons/vercel.svg?color=%23F0F6FC" width="38" alt="Portafolio"></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/51982075166"><picture><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/mdi/whatsapp.svg?color=%231F2328"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%23F0F6FC" width="44" alt="WhatsApp"></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://discord.com/channels/@me/1456788077971378322"><picture><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/mdi/discord.svg?color=%231F2328"><img src="https://api.iconify.design/mdi/discord.svg?color=%23F0F6FC" width="44" alt="Discord"></picture></a>
 </p>
 
 <br>
