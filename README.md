@@ -90,10 +90,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://nicolasquev.github.io/Hanko/"><img src="assets/p-hanko.svg" width="100%" alt="Hanko"></a></h4>
-      <img src="https://img.shields.io/badge/GitHub_Pages-live-F0F6FC?style=flat-square&logo=github&logoColor=white&labelColor=21262D" alt="Live">
-      <p>Tracker de anime con estética de catálogo impreso. Todo se guarda en tu navegador.</p>
-      <sub><code>Next.js</code> <code>TypeScript</code> <code>GSAP</code></sub>
+      <h4><a href="https://play.google.com/store/apps/details?id=app.kumbu.kumbu"><img src="assets/p-kumbu.svg" width="100%" alt="Kumbu"></a></h4>
+      <img src="https://img.shields.io/badge/Google_Play-publicado-F0F6FC?style=flat-square&logo=googleplay&logoColor=white&labelColor=21262D" alt="Google Play">
+      <p>Juego de fiesta para Android: siete minijuegos en tiempo real, cada quien desde su celular.</p>
+      <sub><code>Flutter</code> <code>Firebase</code> <code>Riverpod</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4><img src="assets/p-bot.svg" width="100%" alt="Discord Bot"></h4>
