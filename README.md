@@ -104,12 +104,6 @@
   </tr>
 </table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-actividad-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/h-actividad-light.svg">
-  <img src="assets/h-actividad-dark.svg" width="100%" alt="🔥 Actividad">
-</picture>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=NicolasQuev&hide_border=true&background=0D1117&stroke=21262D&ring=E60012&fire=E60012&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0F6FC&sideLabels=8B949E&dates=6E7681&locale=es">
