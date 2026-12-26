@@ -104,13 +104,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=NicolasQuev&hide_border=true&background=0D1117&stroke=21262D&ring=E60012&fire=E60012&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0F6FC&sideLabels=8B949E&dates=6E7681&locale=es">
-    <img src="https://streak-stats.demolab.com?user=NicolasQuev&hide_border=true&ring=E60012&fire=E60012&currStreakLabel=1F2328&locale=es" alt="Racha de contribuciones">
-  </picture>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-certificaciones-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/h-certificaciones-light.svg">
