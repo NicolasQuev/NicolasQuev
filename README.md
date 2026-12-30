@@ -102,6 +102,14 @@
       <sub><code>Python</code> <code>discord.py</code> <code>Supabase</code></sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://nicqevportafolio.vercel.app/proyectos/doll-theory/"><img src="assets/p-dolltheory.svg" width="100%" alt="Doll Theory"></a></h4>
+      <a href="https://www.tiktok.com/@yarusita.jpg"><img src="https://img.shields.io/badge/@yarusita.jpg-+36_mil_seguidores-F0F6FC?style=flat-square&logo=tiktok&logoColor=white&labelColor=21262D" alt="TikTok de Yarusita: +36 mil seguidores"></a>
+      <p><a href="https://www.tiktok.com/@yarusita.jpg"><img src="assets/yarusita.png" width="24" height="24" align="absmiddle" alt=""></a> Rediseño web en 3D para la tienda de ropa de <a href="https://www.tiktok.com/@yarusita.jpg"><b>Yarusita</b></a>, para celular y laptop.</p>
+      <sub><code>Three.js</code> <code>JavaScript</code> <code>WebGL</code> <code>Blender</code></sub>
+    </td>
+  </tr>
 </table>
 
 <picture>
